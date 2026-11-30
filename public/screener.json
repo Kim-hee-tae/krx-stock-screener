@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": "2026-11-30 02:32:01",
+ "updatedAt": "2026-11-30 08:51:19",
  "scanned": 2626,
  "count": 52,
  "items": [
@@ -324,9 +324,9 @@
    "symbol": "143240.KQ",
    "name": "사람인",
    "market": "KOSDAQ",
-   "price": 16720,
-   "pctHigh": -15.51,
-   "pctLow": 33.02
+   "price": 16730,
+   "pctHigh": -15.46,
+   "pctLow": 33.09
   },
   {
    "code": "377450",
