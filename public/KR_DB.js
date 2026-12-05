@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-05 15:56:49
+// 한국 표준시(KST) 갱신 시각: 2026-12-06 01:16:44
 const KR_DB = [
   { symbol: '067010.KQ', name: '이씨에스', market: 'KOSDAQ' },
   { symbol: '130580.KQ', name: '나이스디앤비', market: 'KOSDAQ' },
