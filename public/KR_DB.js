@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-13 08:52:30
+// 한국 표준시(KST) 갱신 시각: 2026-12-13 21:39:48
 const KR_DB = [
   { symbol: '136660', name: '큐엠씨', market: 'KONEX' },
   { symbol: '192820.KS', name: '코스맥스', market: 'KOSPI' },
