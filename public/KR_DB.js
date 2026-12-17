@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-17 23:10:43
+// 한국 표준시(KST) 갱신 시각: 2026-12-18 04:37:14
 const KR_DB = [
   { symbol: '053800.KQ', name: '안랩', market: 'KOSDAQ' },
   { symbol: '041520.KQ', name: '이엘씨', market: 'KOSDAQ' },
