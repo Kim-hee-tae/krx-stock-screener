@@ -1,179 +1,197 @@
 {
  "version": 2,
- "updatedAt": "2026-12-17 09:48:48",
+ "updatedAt": "2026-12-17 15:58:45",
  "scanned": 2624,
- "count": 67,
+ "count": 74,
  "items": [
   {
-   "code": "489460",
-   "symbol": "489460.KQ",
-   "name": "바이오비쥬",
-   "market": "KOSDAQ",
-   "price": 19390,
-   "pctHigh": -0.46,
-   "pctLow": 270.75
-  },
-  {
-   "code": "065690",
-   "symbol": "065690.KQ",
-   "name": "파커스",
-   "market": "KOSDAQ",
-   "price": 2755,
-   "pctHigh": -1.08,
-   "pctLow": 295.83
-  },
-  {
-   "code": "089860",
-   "symbol": "089860.KS",
-   "name": "롯데렌탈",
+   "code": "010640",
+   "symbol": "010640.KS",
+   "name": "진양폴리",
    "market": "KOSPI",
-   "price": 58300,
-   "pctHigh": -1.35,
-   "pctLow": 118.76
-  },
-  {
-   "code": "052460",
-   "symbol": "052460.KQ",
-   "name": "아이크래프트",
-   "market": "KOSDAQ",
-   "price": 8840,
-   "pctHigh": -1.78,
-   "pctLow": 292.89
-  },
-  {
-   "code": "067010",
-   "symbol": "067010.KQ",
-   "name": "이씨에스",
-   "market": "KOSDAQ",
-   "price": 2945,
-   "pctHigh": -1.83,
-   "pctLow": 60.05
-  },
-  {
-   "code": "041520",
-   "symbol": "041520.KQ",
-   "name": "이엘씨",
-   "market": "KOSDAQ",
-   "price": 14360,
-   "pctHigh": -2.25,
-   "pctLow": 126.86
-  },
-  {
-   "code": "130580",
-   "symbol": "130580.KQ",
-   "name": "나이스디앤비",
-   "market": "KOSDAQ",
-   "price": 8150,
-   "pctHigh": -2.98,
-   "pctLow": 56.73
-  },
-  {
-   "code": "029460",
-   "symbol": "029460.KS",
-   "name": "케이씨",
-   "market": "KOSPI",
-   "price": 57600,
-   "pctHigh": -3.19,
-   "pctLow": 144.07
-  },
-  {
-   "code": "116100",
-   "symbol": "116100",
-   "name": "태양기계",
-   "market": "KONEX",
-   "price": 900,
-   "pctHigh": -3.23,
-   "pctLow": 98.68
-  },
-  {
-   "code": "192820",
-   "symbol": "192820.KS",
-   "name": "코스맥스",
-   "market": "KOSPI",
-   "price": 356000,
-   "pctHigh": -3.26,
-   "pctLow": 152.48
-  },
-  {
-   "code": "093320",
-   "symbol": "093320.KQ",
-   "name": "케이아이엔엑스",
-   "market": "KOSDAQ",
-   "price": 174400,
-   "pctHigh": -3.27,
-   "pctLow": 81.48
-  },
-  {
-   "code": "028050",
-   "symbol": "028050.KS",
-   "name": "삼성E&A",
-   "market": "KOSPI",
-   "price": 67900,
-   "pctHigh": -3.41,
-   "pctLow": 193.3
-  },
-  {
-   "code": "162120",
-   "symbol": "162120",
-   "name": "루켄테크놀러지스",
-   "market": "KONEX",
-   "price": 4425,
-   "pctHigh": -3.59,
-   "pctLow": 95.8
-  },
-  {
-   "code": "044820",
-   "symbol": "044820.KS",
-   "name": "코스맥스비티아이",
-   "market": "KOSPI",
-   "price": 28500,
-   "pctHigh": -3.72,
-   "pctLow": 141.32
-  },
-  {
-   "code": "077500",
-   "symbol": "077500.KS",
-   "name": "유니퀘스트",
-   "market": "KOSPI",
-   "price": 13600,
-   "pctHigh": -4.56,
-   "pctLow": 233.74
+   "price": 5450,
+   "pctHigh": 0.0,
+   "pctLow": 280.32
   },
   {
    "code": "053800",
    "symbol": "053800.KQ",
    "name": "안랩",
    "market": "KOSDAQ",
-   "price": 280000,
-   "pctHigh": -5.72,
-   "pctLow": 451.18
+   "price": 308000,
+   "pctHigh": -0.48,
+   "pctLow": 506.3
   },
   {
-   "code": "092870",
-   "symbol": "092870.KQ",
-   "name": "엑시콘",
+   "code": "041520",
+   "symbol": "041520.KQ",
+   "name": "이엘씨",
    "market": "KOSDAQ",
-   "price": 70400,
-   "pctHigh": -5.76,
-   "pctLow": 596.34
+   "price": 14620,
+   "pctHigh": -0.48,
+   "pctLow": 130.96
   },
   {
-   "code": "280360",
-   "symbol": "280360.KS",
-   "name": "롯데웰푸드",
+   "code": "065690",
+   "symbol": "065690.KQ",
+   "name": "파커스",
+   "market": "KOSDAQ",
+   "price": 2765,
+   "pctHigh": -0.9,
+   "pctLow": 297.27
+  },
+  {
+   "code": "089860",
+   "symbol": "089860.KS",
+   "name": "롯데렌탈",
    "market": "KOSPI",
-   "price": 145100,
-   "pctHigh": -6.39,
-   "pctLow": 61.22
+   "price": 58500,
+   "pctHigh": -1.02,
+   "pctLow": 119.51
+  },
+  {
+   "code": "116100",
+   "symbol": "116100",
+   "name": "태양기계",
+   "market": "KONEX",
+   "price": 920,
+   "pctHigh": -1.08,
+   "pctLow": 103.09
+  },
+  {
+   "code": "067010",
+   "symbol": "067010.KQ",
+   "name": "이씨에스",
+   "market": "KOSDAQ",
+   "price": 2960,
+   "pctHigh": -1.33,
+   "pctLow": 60.87
+  },
+  {
+   "code": "489460",
+   "symbol": "489460.KQ",
+   "name": "바이오비쥬",
+   "market": "KOSDAQ",
+   "price": 19350,
+   "pctHigh": -1.38,
+   "pctLow": 269.98
+  },
+  {
+   "code": "029460",
+   "symbol": "029460.KS",
+   "name": "케이씨",
+   "market": "KOSPI",
+   "price": 58500,
+   "pctHigh": -1.68,
+   "pctLow": 147.88
+  },
+  {
+   "code": "052460",
+   "symbol": "052460.KQ",
+   "name": "아이크래프트",
+   "market": "KOSDAQ",
+   "price": 8920,
+   "pctHigh": -2.19,
+   "pctLow": 296.44
+  },
+  {
+   "code": "028050",
+   "symbol": "028050.KS",
+   "name": "삼성E&A",
+   "market": "KOSPI",
+   "price": 68400,
+   "pctHigh": -2.7,
+   "pctLow": 195.46
+  },
+  {
+   "code": "093320",
+   "symbol": "093320.KQ",
+   "name": "케이아이엔엑스",
+   "market": "KOSDAQ",
+   "price": 175000,
+   "pctHigh": -2.94,
+   "pctLow": 82.1
   },
   {
    "code": "051160",
    "symbol": "051160.KQ",
    "name": "지어소프트",
    "market": "KOSDAQ",
-   "price": 17950,
-   "pctHigh": -6.56,
-   "pctLow": 186.28
+   "price": 18550,
+   "pctHigh": -3.44,
+   "pctLow": 195.85
+  },
+  {
+   "code": "192820",
+   "symbol": "192820.KS",
+   "name": "코스맥스",
+   "market": "KOSPI",
+   "price": 352500,
+   "pctHigh": -4.21,
+   "pctLow": 150.0
+  },
+  {
+   "code": "077500",
+   "symbol": "077500.KS",
+   "name": "유니퀘스트",
+   "market": "KOSPI",
+   "price": 13640,
+   "pctHigh": -4.28,
+   "pctLow": 234.72
+  },
+  {
+   "code": "044820",
+   "symbol": "044820.KS",
+   "name": "코스맥스비티아이",
+   "market": "KOSPI",
+   "price": 28250,
+   "pctHigh": -4.56,
+   "pctLow": 139.2
+  },
+  {
+   "code": "092870",
+   "symbol": "092870.KQ",
+   "name": "엑시콘",
+   "market": "KOSDAQ",
+   "price": 71200,
+   "pctHigh": -4.69,
+   "pctLow": 604.25
+  },
+  {
+   "code": "162120",
+   "symbol": "162120",
+   "name": "루켄테크놀러지스",
+   "market": "KONEX",
+   "price": 4370,
+   "pctHigh": -4.79,
+   "pctLow": 93.36
+  },
+  {
+   "code": "094840",
+   "symbol": "094840.KQ",
+   "name": "슈프리마에이치큐",
+   "market": "KOSDAQ",
+   "price": 14840,
+   "pctHigh": -4.87,
+   "pctLow": 144.88
+  },
+  {
+   "code": "130580",
+   "symbol": "130580.KQ",
+   "name": "나이스디앤비",
+   "market": "KOSDAQ",
+   "price": 7980,
+   "pctHigh": -5.0,
+   "pctLow": 53.46
+  },
+  {
+   "code": "236200",
+   "symbol": "236200.KQ",
+   "name": "슈프리마",
+   "market": "KOSDAQ",
+   "price": 66900,
+   "pctHigh": -5.11,
+   "pctLow": 93.91
   },
   {
    "code": "379390",
@@ -185,274 +203,256 @@
    "pctLow": 26.7
   },
   {
-   "code": "079940",
-   "symbol": "079940.KQ",
-   "name": "가비아",
-   "market": "KOSDAQ",
-   "price": 48850,
-   "pctHigh": -6.95,
-   "pctLow": 96.18
-  },
-  {
    "code": "453340",
    "symbol": "453340.KS",
    "name": "현대그린푸드",
    "market": "KOSPI",
-   "price": 20000,
-   "pctHigh": -6.98,
-   "pctLow": 36.52
+   "price": 20050,
+   "pctHigh": -6.74,
+   "pctLow": 36.86
   },
   {
-   "code": "068930",
-   "symbol": "068930.KQ",
-   "name": "디지털대성",
+   "code": "280360",
+   "symbol": "280360.KS",
+   "name": "롯데웰푸드",
+   "market": "KOSPI",
+   "price": 144200,
+   "pctHigh": -6.97,
+   "pctLow": 60.22
+  },
+  {
+   "code": "079940",
+   "symbol": "079940.KQ",
+   "name": "가비아",
    "market": "KOSDAQ",
-   "price": 10230,
-   "pctHigh": -7.25,
-   "pctLow": 50.22
+   "price": 48750,
+   "pctHigh": -7.14,
+   "pctLow": 95.78
   },
   {
    "code": "136660",
    "symbol": "136660",
    "name": "큐엠씨",
    "market": "KONEX",
-   "price": 2595,
-   "pctHigh": -7.32,
-   "pctLow": 154.41
-  },
-  {
-   "code": "010640",
-   "symbol": "010640.KS",
-   "name": "진양폴리",
-   "market": "KOSPI",
-   "price": 5050,
-   "pctHigh": -7.34,
-   "pctLow": 252.41
-  },
-  {
-   "code": "094840",
-   "symbol": "094840.KQ",
-   "name": "슈프리마에이치큐",
-   "market": "KOSDAQ",
-   "price": 14455,
-   "pctHigh": -7.34,
-   "pctLow": 138.53
-  },
-  {
-   "code": "051630",
-   "symbol": "051630.KS",
-   "name": "진양화학",
-   "market": "KOSPI",
-   "price": 7680,
-   "pctHigh": -7.36,
-   "pctLow": 772.73
+   "price": 2590,
+   "pctHigh": -7.5,
+   "pctLow": 153.92
   },
   {
    "code": "192440",
    "symbol": "192440.KQ",
    "name": "슈피겐코리아",
    "market": "KOSDAQ",
-   "price": 13190,
-   "pctHigh": -7.76,
-   "pctLow": 84.3
+   "price": 13210,
+   "pctHigh": -7.62,
+   "pctLow": 84.57
+  },
+  {
+   "code": "042510",
+   "symbol": "042510.KQ",
+   "name": "라온시큐어",
+   "market": "KOSDAQ",
+   "price": 27600,
+   "pctHigh": -8.0,
+   "pctLow": 336.71
   },
   {
    "code": "092730",
    "symbol": "092730.KQ",
    "name": "네오팜",
    "market": "KOSDAQ",
-   "price": 23950,
-   "pctHigh": -7.88,
-   "pctLow": 53.62
+   "price": 23900,
+   "pctHigh": -8.08,
+   "pctLow": 53.3
   },
   {
    "code": "008930",
    "symbol": "008930.KS",
    "name": "한미사이언스",
    "market": "KOSPI",
-   "price": 62900,
-   "pctHigh": -8.18,
-   "pctLow": 145.7
-  },
-  {
-   "code": "036800",
-   "symbol": "036800.KQ",
-   "name": "나이스정보통신",
-   "market": "KOSDAQ",
-   "price": 7980,
-   "pctHigh": -8.8,
-   "pctLow": 77.33
-  },
-  {
-   "code": "236200",
-   "symbol": "236200.KQ",
-   "name": "슈프리마",
-   "market": "KOSDAQ",
-   "price": 63800,
-   "pctHigh": -9.5,
-   "pctLow": 84.93
+   "price": 62600,
+   "pctHigh": -8.61,
+   "pctLow": 144.53
   },
   {
    "code": "011200",
    "symbol": "011200.KS",
    "name": "HMM",
    "market": "KOSPI",
-   "price": 22700,
-   "pctHigh": -9.56,
-   "pctLow": 26.74
+   "price": 22900,
+   "pctHigh": -8.76,
+   "pctLow": 27.86
   },
   {
-   "code": "244920",
-   "symbol": "244920.KS",
-   "name": "에이플러스에셋",
+   "code": "051630",
+   "symbol": "051630.KS",
+   "name": "진양화학",
    "market": "KOSPI",
-   "price": 14370,
-   "pctHigh": -9.62,
-   "pctLow": 68.27
+   "price": 7560,
+   "pctHigh": -8.81,
+   "pctLow": 759.09
   },
   {
-   "code": "282330",
-   "symbol": "282330.KS",
-   "name": "BGF리테일",
-   "market": "KOSPI",
-   "price": 140800,
-   "pctHigh": -10.09,
-   "pctLow": 39.13
-  },
-  {
-   "code": "377450",
-   "symbol": "377450.KQ",
-   "name": "리파인",
+   "code": "068930",
+   "symbol": "068930.KQ",
+   "name": "디지털대성",
    "market": "KOSDAQ",
-   "price": 15410,
-   "pctHigh": -10.92,
-   "pctLow": 83.02
+   "price": 10010,
+   "pctHigh": -9.25,
+   "pctLow": 46.99
   },
   {
    "code": "017890",
    "symbol": "017890.KQ",
    "name": "한국알콜",
    "market": "KOSDAQ",
-   "price": 15070,
-   "pctHigh": -11.14,
-   "pctLow": 51.0
-  },
-  {
-   "code": "251970",
-   "symbol": "251970.KQ",
-   "name": "펌텍코리아",
-   "market": "KOSDAQ GLOBAL",
-   "price": 75300,
-   "pctHigh": -11.2,
-   "pctLow": 139.81
-  },
-  {
-   "code": "143240",
-   "symbol": "143240.KQ",
-   "name": "사람인",
-   "market": "KOSDAQ",
-   "price": 17520,
-   "pctHigh": -11.47,
-   "pctLow": 39.38
-  },
-  {
-   "code": "035610",
-   "symbol": "035610.KQ",
-   "name": "솔본",
-   "market": "KOSDAQ",
-   "price": 4945,
-   "pctHigh": -11.7,
-   "pctLow": 56.74
+   "price": 15250,
+   "pctHigh": -10.08,
+   "pctLow": 52.81
   },
   {
    "code": "131090",
    "symbol": "131090.KQ",
    "name": "시큐브",
    "market": "KOSDAQ",
-   "price": 4775,
-   "pctHigh": -11.74,
-   "pctLow": 38.41
-  },
-  {
-   "code": "188260",
-   "symbol": "188260.KQ",
-   "name": "세니젠",
-   "market": "KOSDAQ",
-   "price": 2550,
-   "pctHigh": -11.76,
-   "pctLow": 90.16
+   "price": 4855,
+   "pctHigh": -10.26,
+   "pctLow": 40.72
   },
   {
    "code": "089590",
    "symbol": "089590.KS",
    "name": "제주항공",
    "market": "KOSPI",
-   "price": 10280,
-   "pctHigh": -11.76,
-   "pctLow": 157.97
-  },
-  {
-   "code": "066670",
-   "symbol": "066670.KQ",
-   "name": "디티씨",
-   "market": "KOSDAQ",
-   "price": 3245,
-   "pctHigh": -12.3,
-   "pctLow": 43.27
-  },
-  {
-   "code": "204620",
-   "symbol": "204620.KQ",
-   "name": "글로벌텍스프리",
-   "market": "KOSDAQ",
-   "price": 6140,
-   "pctHigh": -12.78,
-   "pctLow": 55.25
-  },
-  {
-   "code": "148930",
-   "symbol": "148930.KQ",
-   "name": "에이치와이티씨",
-   "market": "KOSDAQ",
-   "price": 3415,
-   "pctHigh": -13.1,
-   "pctLow": 51.78
+   "price": 10440,
+   "pctHigh": -10.39,
+   "pctLow": 161.98
   },
   {
    "code": "036710",
    "symbol": "036710.KQ",
    "name": "심텍홀딩스",
    "market": "KOSDAQ",
-   "price": 7140,
-   "pctHigh": -13.14,
-   "pctLow": 251.72
+   "price": 7320,
+   "pctHigh": -10.95,
+   "pctLow": 260.59
   },
   {
-   "code": "134060",
-   "symbol": "134060.KQ",
-   "name": "이퓨쳐",
+   "code": "036800",
+   "symbol": "036800.KQ",
+   "name": "나이스정보통신",
    "market": "KOSDAQ",
-   "price": 5840,
-   "pctHigh": -13.48,
-   "pctLow": 65.44
+   "price": 7790,
+   "pctHigh": -10.97,
+   "pctLow": 73.11
   },
   {
-   "code": "281820",
-   "symbol": "281820.KS",
-   "name": "케이씨텍",
+   "code": "282330",
+   "symbol": "282330.KS",
+   "name": "BGF리테일",
    "market": "KOSPI",
-   "price": 114900,
-   "pctHigh": -14.32,
-   "pctLow": 227.35
+   "price": 139100,
+   "pctHigh": -11.17,
+   "pctLow": 37.45
+  },
+  {
+   "code": "251970",
+   "symbol": "251970.KQ",
+   "name": "펌텍코리아",
+   "market": "KOSDAQ GLOBAL",
+   "price": 75100,
+   "pctHigh": -11.44,
+   "pctLow": 139.17
+  },
+  {
+   "code": "204620",
+   "symbol": "204620.KQ",
+   "name": "글로벌텍스프리",
+   "market": "KOSDAQ",
+   "price": 6210,
+   "pctHigh": -11.79,
+   "pctLow": 57.02
+  },
+  {
+   "code": "244920",
+   "symbol": "244920.KS",
+   "name": "에이플러스에셋",
+   "market": "KOSPI",
+   "price": 14020,
+   "pctHigh": -11.82,
+   "pctLow": 64.17
+  },
+  {
+   "code": "143240",
+   "symbol": "143240.KQ",
+   "name": "사람인",
+   "market": "KOSDAQ",
+   "price": 17420,
+   "pctHigh": -11.98,
+   "pctLow": 38.58
+  },
+  {
+   "code": "035610",
+   "symbol": "035610.KQ",
+   "name": "솔본",
+   "market": "KOSDAQ",
+   "price": 4920,
+   "pctHigh": -12.14,
+   "pctLow": 55.94
+  },
+  {
+   "code": "377450",
+   "symbol": "377450.KQ",
+   "name": "리파인",
+   "market": "KOSDAQ",
+   "price": 15170,
+   "pctHigh": -12.31,
+   "pctLow": 80.17
+  },
+  {
+   "code": "005430",
+   "symbol": "005430.KS",
+   "name": "한국공항",
+   "market": "KOSPI",
+   "price": 97900,
+   "pctHigh": -13.29,
+   "pctLow": 80.63
   },
   {
    "code": "069330",
    "symbol": "069330.KQ",
    "name": "유아이디",
    "market": "KOSDAQ",
-   "price": 1149,
-   "pctHigh": -14.32,
-   "pctLow": 61.83
+   "price": 1161,
+   "pctHigh": -13.42,
+   "pctLow": 63.52
+  },
+  {
+   "code": "059090",
+   "symbol": "059090.KQ",
+   "name": "미코",
+   "market": "KOSDAQ",
+   "price": 25300,
+   "pctHigh": -13.5,
+   "pctLow": 123.89
+  },
+  {
+   "code": "188260",
+   "symbol": "188260.KQ",
+   "name": "세니젠",
+   "market": "KOSDAQ",
+   "price": 2490,
+   "pctHigh": -13.84,
+   "pctLow": 85.68
+  },
+  {
+   "code": "148930",
+   "symbol": "148930.KQ",
+   "name": "에이치와이티씨",
+   "market": "KOSDAQ",
+   "price": 3380,
+   "pctHigh": -13.99,
+   "pctLow": 50.22
   },
   {
    "code": "137080",
@@ -464,103 +464,148 @@
    "pctLow": 117.96
   },
   {
-   "code": "161890",
-   "symbol": "161890.KS",
-   "name": "한국콜마",
-   "market": "KOSPI",
-   "price": 141700,
-   "pctHigh": -14.59,
-   "pctLow": 133.83
+   "code": "134060",
+   "symbol": "134060.KQ",
+   "name": "이퓨쳐",
+   "market": "KOSDAQ",
+   "price": 5770,
+   "pctHigh": -14.52,
+   "pctLow": 63.46
   },
   {
-   "code": "042510",
-   "symbol": "042510.KQ",
-   "name": "라온시큐어",
+   "code": "033560",
+   "symbol": "033560.KQ",
+   "name": "블루콤",
    "market": "KOSDAQ",
-   "price": 25450,
-   "pctHigh": -15.17,
-   "pctLow": 302.69
+   "price": 5770,
+   "pctHigh": -14.9,
+   "pctLow": 109.06
+  },
+  {
+   "code": "281820",
+   "symbol": "281820.KS",
+   "name": "케이씨텍",
+   "market": "KOSPI",
+   "price": 114000,
+   "pctHigh": -14.99,
+   "pctLow": 224.79
   },
   {
    "code": "121440",
    "symbol": "121440.KQ",
    "name": "골프존홀딩스",
    "market": "KOSDAQ",
-   "price": 8730,
-   "pctHigh": -15.24,
-   "pctLow": 113.45
+   "price": 8720,
+   "pctHigh": -15.34,
+   "pctLow": 113.2
   },
   {
-   "code": "059090",
-   "symbol": "059090.KQ",
-   "name": "미코",
-   "market": "KOSDAQ",
-   "price": 24450,
-   "pctHigh": -16.41,
-   "pctLow": 116.37
+   "code": "161890",
+   "symbol": "161890.KS",
+   "name": "한국콜마",
+   "market": "KOSPI",
+   "price": 138700,
+   "pctHigh": -16.4,
+   "pctLow": 128.88
   },
   {
    "code": "263860",
    "symbol": "263860.KQ",
    "name": "지니언스",
    "market": "KOSDAQ",
-   "price": 63200,
-   "pctHigh": -18.66,
-   "pctLow": 474.55
+   "price": 64700,
+   "pctHigh": -16.73,
+   "pctLow": 488.18
   },
   {
    "code": "150900",
    "symbol": "150900.KQ",
    "name": "파수AI",
    "market": "KOSDAQ",
-   "price": 10350,
-   "pctHigh": -19.14,
-   "pctLow": 279.82
+   "price": 10640,
+   "pctHigh": -16.88,
+   "pctLow": 290.46
   },
   {
    "code": "070590",
    "symbol": "070590.KQ",
    "name": "인티큐브",
    "market": "KOSDAQ",
-   "price": 2740,
-   "pctHigh": -20.12,
-   "pctLow": 88.06
-  },
-  {
-   "code": "000400",
-   "symbol": "000400.KS",
-   "name": "롯데손해보험",
-   "market": "KOSPI",
-   "price": 2620,
-   "pctHigh": -20.12,
-   "pctLow": 66.24
-  },
-  {
-   "code": "086670",
-   "symbol": "086670.KQ",
-   "name": "비엠티",
-   "market": "KOSDAQ",
-   "price": 17690,
-   "pctHigh": -20.32,
-   "pctLow": 57.95
-  },
-  {
-   "code": "241710",
-   "symbol": "241710.KQ",
-   "name": "코스메카코리아",
-   "market": "KOSDAQ GLOBAL",
-   "price": 122500,
-   "pctHigh": -21.22,
-   "pctLow": 94.75
+   "price": 2825,
+   "pctHigh": -17.64,
+   "pctLow": 93.89
   },
   {
    "code": "356680",
    "symbol": "356680.KQ",
    "name": "엑스게이트",
    "market": "KOSDAQ",
-   "price": 28000,
-   "pctHigh": -21.24,
-   "pctLow": 359.02
+   "price": 28950,
+   "pctHigh": -18.57,
+   "pctLow": 374.59
+  },
+  {
+   "code": "086670",
+   "symbol": "086670.KQ",
+   "name": "비엠티",
+   "market": "KOSDAQ",
+   "price": 18000,
+   "pctHigh": -18.92,
+   "pctLow": 60.71
+  },
+  {
+   "code": "000400",
+   "symbol": "000400.KS",
+   "name": "롯데손해보험",
+   "market": "KOSPI",
+   "price": 2645,
+   "pctHigh": -19.36,
+   "pctLow": 67.83
+  },
+  {
+   "code": "043590",
+   "symbol": "043590.KQ",
+   "name": "웰킵스하이텍",
+   "market": "KOSDAQ",
+   "price": 2220,
+   "pctHigh": -19.39,
+   "pctLow": 196.0
+  },
+  {
+   "code": "036540",
+   "symbol": "036540.KQ",
+   "name": "SFA반도체",
+   "market": "KOSDAQ",
+   "price": 9830,
+   "pctHigh": -20.53,
+   "pctLow": 163.19
+  },
+  {
+   "code": "456010",
+   "symbol": "456010.KQ",
+   "name": "아이씨티케이",
+   "market": "KOSDAQ",
+   "price": 35350,
+   "pctHigh": -20.83,
+   "pctLow": 221.36
+  },
+  {
+   "code": "052860",
+   "symbol": "052860.KQ",
+   "name": "아이앤씨",
+   "market": "KOSDAQ",
+   "price": 6500,
+   "pctHigh": -21.21,
+   "pctLow": 190.83
+  },
+  {
+   "code": "014710",
+   "symbol": "014710.KS",
+   "name": "사조씨푸드",
+   "market": "KOSPI",
+   "price": 9740,
+   "pctHigh": -21.51,
+   "pctLow": 50.31
   },
   {
    "code": "191600",
@@ -572,40 +617,58 @@
    "pctLow": 133.52
   },
   {
-   "code": "036540",
-   "symbol": "036540.KQ",
-   "name": "SFA반도체",
-   "market": "KOSDAQ",
-   "price": 9630,
-   "pctHigh": -22.15,
-   "pctLow": 157.83
-  },
-  {
-   "code": "014710",
-   "symbol": "014710.KS",
-   "name": "사조씨푸드",
-   "market": "KOSPI",
-   "price": 9590,
-   "pctHigh": -22.72,
-   "pctLow": 47.99
-  },
-  {
-   "code": "199290",
-   "symbol": "199290",
-   "name": "바이오프로테크",
-   "market": "KONEX",
-   "price": 500,
-   "pctHigh": -23.08,
-   "pctLow": 79.21
+   "code": "241710",
+   "symbol": "241710.KQ",
+   "name": "코스메카코리아",
+   "market": "KOSDAQ GLOBAL",
+   "price": 121400,
+   "pctHigh": -21.93,
+   "pctLow": 93.0
   },
   {
    "code": "290550",
    "symbol": "290550.KQ",
    "name": "디케이티",
    "market": "KOSDAQ",
-   "price": 29350,
-   "pctHigh": -23.27,
-   "pctLow": 340.69
+   "price": 29400,
+   "pctHigh": -23.14,
+   "pctLow": 341.44
+  },
+  {
+   "code": "045510",
+   "symbol": "045510.KQ",
+   "name": "정원엔시스",
+   "market": "KOSDAQ",
+   "price": 1295,
+   "pctHigh": -23.19,
+   "pctLow": 100.46
+  },
+  {
+   "code": "181710",
+   "symbol": "181710.KS",
+   "name": "NHN",
+   "market": "KOSPI",
+   "price": 67800,
+   "pctHigh": -23.91,
+   "pctLow": 140.43
+  },
+  {
+   "code": "069640",
+   "symbol": "069640.KS",
+   "name": "한세엠케이",
+   "market": "KOSPI",
+   "price": 1355,
+   "pctHigh": -24.72,
+   "pctLow": 69.38
+  },
+  {
+   "code": "018260",
+   "symbol": "018260.KS",
+   "name": "삼성에스디에스",
+   "market": "KOSPI",
+   "price": 291500,
+   "pctHigh": -24.97,
+   "pctLow": 99.52
   }
  ]
 }
