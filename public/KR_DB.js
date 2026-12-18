@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-18 20:01:18
+// 한국 표준시(KST) 갱신 시각: 2026-12-19 02:32:36
 const KR_DB = [
   { symbol: '041520.KQ', name: '이엘씨', market: 'KOSDAQ' },
   { symbol: '028050.KS', name: '삼성E&A', market: 'KOSPI' },
