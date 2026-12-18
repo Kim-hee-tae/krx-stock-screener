@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updatedAt": "2026-12-18 04:37:14",
+ "updatedAt": "2026-12-18 08:27:36",
  "scanned": 2624,
  "count": 75,
  "items": [
@@ -221,6 +221,15 @@
    "pctLow": 96.39
   },
   {
+   "code": "092730",
+   "symbol": "092730.KQ",
+   "name": "네오팜",
+   "market": "KOSDAQ",
+   "price": 24200,
+   "pctHigh": -6.92,
+   "pctLow": 55.23
+  },
+  {
    "code": "280360",
    "symbol": "280360.KS",
    "name": "롯데웰푸드",
@@ -246,15 +255,6 @@
    "price": 5020,
    "pctHigh": -7.21,
    "pctLow": 45.51
-  },
-  {
-   "code": "092730",
-   "symbol": "092730.KQ",
-   "name": "네오팜",
-   "market": "KOSDAQ",
-   "price": 24100,
-   "pctHigh": -7.31,
-   "pctLow": 54.59
   },
   {
    "code": "136660",
@@ -410,15 +410,6 @@
    "pctLow": 57.02
   },
   {
-   "code": "143240",
-   "symbol": "143240.KQ",
-   "name": "사람인",
-   "market": "KOSDAQ",
-   "price": 17440,
-   "pctHigh": -11.87,
-   "pctLow": 38.74
-  },
-  {
    "code": "069330",
    "symbol": "069330.KQ",
    "name": "유아이디",
@@ -435,6 +426,15 @@
    "price": 4920,
    "pctHigh": -12.14,
    "pctLow": 55.94
+  },
+  {
+   "code": "143240",
+   "symbol": "143240.KQ",
+   "name": "사람인",
+   "market": "KOSDAQ",
+   "price": 17300,
+   "pctHigh": -12.58,
+   "pctLow": 37.63
   },
   {
    "code": "059090",
@@ -603,9 +603,9 @@
    "symbol": "052860.KQ",
    "name": "아이앤씨",
    "market": "KOSDAQ",
-   "price": 6560,
-   "pctHigh": -20.48,
-   "pctLow": 193.51
+   "price": 6640,
+   "pctHigh": -19.52,
+   "pctLow": 197.09
   },
   {
    "code": "456010",

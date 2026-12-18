@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-18 04:37:14
+// 한국 표준시(KST) 갱신 시각: 2026-12-18 08:27:36
 const KR_DB = [
   { symbol: '053800.KQ', name: '안랩', market: 'KOSDAQ' },
   { symbol: '041520.KQ', name: '이엘씨', market: 'KOSDAQ' },
@@ -24,10 +24,10 @@ const KR_DB = [
   { symbol: '192440.KQ', name: '슈피겐코리아', market: 'KOSDAQ' },
   { symbol: '379390', name: '이성씨엔아이', market: 'KONEX' },
   { symbol: '079940.KQ', name: '가비아', market: 'KOSDAQ' },
+  { symbol: '092730.KQ', name: '네오팜', market: 'KOSDAQ' },
   { symbol: '280360.KS', name: '롯데웰푸드', market: 'KOSPI' },
   { symbol: '453340.KS', name: '현대그린푸드', market: 'KOSPI' },
   { symbol: '131090.KQ', name: '시큐브', market: 'KOSDAQ' },
-  { symbol: '092730.KQ', name: '네오팜', market: 'KOSDAQ' },
   { symbol: '136660', name: '큐엠씨', market: 'KONEX' },
   { symbol: '042510.KQ', name: '라온시큐어', market: 'KOSDAQ' },
   { symbol: '008930.KS', name: '한미사이언스', market: 'KOSPI' },
@@ -45,9 +45,9 @@ const KR_DB = [
   { symbol: '244920.KS', name: '에이플러스에셋', market: 'KOSPI' },
   { symbol: '251970.KQ', name: '펌텍코리아', market: 'KOSDAQ GLOBAL' },
   { symbol: '204620.KQ', name: '글로벌텍스프리', market: 'KOSDAQ' },
-  { symbol: '143240.KQ', name: '사람인', market: 'KOSDAQ' },
   { symbol: '069330.KQ', name: '유아이디', market: 'KOSDAQ' },
   { symbol: '035610.KQ', name: '솔본', market: 'KOSDAQ' },
+  { symbol: '143240.KQ', name: '사람인', market: 'KOSDAQ' },
   { symbol: '059090.KQ', name: '미코', market: 'KOSDAQ' },
   { symbol: '137080.KQ', name: '나래나노텍', market: 'KOSDAQ' },
   { symbol: '005430.KS', name: '한국공항', market: 'KOSPI' },
