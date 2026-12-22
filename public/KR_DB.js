@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-23 00:40:56
+// 한국 표준시(KST) 갱신 시각: 2026-12-23 06:18:15
 const KR_DB = [
   { symbol: '116100', name: '태양기계', market: 'KONEX' },
   { symbol: '000700.KS', name: '유수홀딩스', market: 'KOSPI' },
