@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-27 02:57:24
+// 한국 표준시(KST) 갱신 시각: 2026-12-27 06:39:03
 const KR_DB = [
   { symbol: '136660', name: '큐엠씨', market: 'KONEX' },
   { symbol: '311060', name: '엘에이티', market: 'KONEX' },
