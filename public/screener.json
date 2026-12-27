@@ -1,9 +1,27 @@
 {
  "version": 2,
- "updatedAt": "2026-12-27 10:17:11",
- "scanned": 2525,
- "count": 80,
+ "updatedAt": "2026-12-27 17:29:52",
+ "scanned": 2625,
+ "count": 88,
  "items": [
+  {
+   "code": "136660",
+   "symbol": "136660",
+   "name": "큐엠씨",
+   "market": "KONEX",
+   "price": 2800,
+   "pctHigh": 0.0,
+   "pctLow": 174.51
+  },
+  {
+   "code": "311060",
+   "symbol": "311060",
+   "name": "엘에이티",
+   "market": "KONEX",
+   "price": 5330,
+   "pctHigh": 0.0,
+   "pctLow": 90.02
+  },
   {
    "code": "041520",
    "symbol": "041520.KQ",
@@ -23,15 +41,6 @@
    "pctLow": 157.0
   },
   {
-   "code": "236200",
-   "symbol": "236200.KQ",
-   "name": "슈프리마",
-   "market": "KOSDAQ",
-   "price": 71800,
-   "pctHigh": -0.83,
-   "pctLow": 108.12
-  },
-  {
    "code": "067010",
    "symbol": "067010.KQ",
    "name": "이씨에스",
@@ -39,6 +48,15 @@
    "price": 2975,
    "pctHigh": -0.83,
    "pctLow": 61.68
+  },
+  {
+   "code": "236200",
+   "symbol": "236200.KQ",
+   "name": "슈프리마",
+   "market": "KOSDAQ",
+   "price": 71800,
+   "pctHigh": -0.83,
+   "pctLow": 108.12
   },
   {
    "code": "089860",
@@ -84,6 +102,15 @@
    "price": 17340,
    "pctHigh": -2.36,
    "pctLow": 73.75
+  },
+  {
+   "code": "116100",
+   "symbol": "116100",
+   "name": "태양기계",
+   "market": "KONEX",
+   "price": 1000,
+   "pctHigh": -2.91,
+   "pctLow": 120.75
   },
   {
    "code": "093520",
@@ -147,6 +174,15 @@
    "price": 15280,
    "pctHigh": -5.45,
    "pctLow": 152.15
+  },
+  {
+   "code": "162120",
+   "symbol": "162120",
+   "name": "루켄테크놀러지스",
+   "market": "KONEX",
+   "price": 5430,
+   "pctHigh": -5.57,
+   "pctLow": 140.27
   },
   {
    "code": "130580",
@@ -509,6 +545,15 @@
    "pctLow": 118.83
   },
   {
+   "code": "245450",
+   "symbol": "245450",
+   "name": "씨앤에스링크",
+   "market": "KONEX",
+   "price": 1998,
+   "pctHigh": -13.13,
+   "pctLow": 84.32
+  },
+  {
    "code": "092870",
    "symbol": "092870.KQ",
    "name": "엑시콘",
@@ -572,6 +617,15 @@
    "pctLow": 79.72
   },
   {
+   "code": "199290",
+   "symbol": "199290",
+   "name": "바이오프로테크",
+   "market": "KONEX",
+   "price": 500,
+   "pctHigh": -16.67,
+   "pctLow": 79.21
+  },
+  {
    "code": "052860",
    "symbol": "052860.KQ",
    "name": "아이앤씨",
@@ -624,6 +678,15 @@
    "price": 305500,
    "pctHigh": -21.36,
    "pctLow": 109.1
+  },
+  {
+   "code": "191600",
+   "symbol": "191600",
+   "name": "블루탑",
+   "market": "KONEX",
+   "price": 12440,
+   "pctHigh": -21.42,
+   "pctLow": 134.27
   },
   {
    "code": "161890",
@@ -705,6 +768,15 @@
    "price": 7000,
    "pctHigh": -22.74,
    "pctLow": 695.45
+  },
+  {
+   "code": "276240",
+   "symbol": "276240",
+   "name": "엘리비젼",
+   "market": "KONEX",
+   "price": 860,
+   "pctHigh": -23.56,
+   "pctLow": 174.76
   },
   {
    "code": "036540",
