@@ -1,4 +1,4 @@
-// 한국 표준시(KST) 갱신 시각: 2026-12-31 06:55:10
+// 한국 표준시(KST) 갱신 시각: 2026-12-31 11:20:00
 const KR_DB = [
   { symbol: '000700.KS', name: '유수홀딩스', market: 'KOSPI' },
   { symbol: '311060', name: '엘에이티', market: 'KONEX' },
